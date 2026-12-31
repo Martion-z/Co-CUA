@@ -1,0 +1,4 @@
+# The harness itself needs only requests; all environment/scoring code
+# comes from the pinned OSWorld-V2 checkout at OSWORLD_ROOT (install its
+# own dependencies there, e.g. `uv sync --frozen`).
+requests>=2.31

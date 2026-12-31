@@ -1,0 +1,8 @@
+{
+  "note": "Example task list. Replace with the exact task-id list of the reported evaluation (the offline 82-task subset list ships under results/ once trajectories are published).",
+  "tasks": [
+    "task_001",
+    "task_002",
+    "task_003"
+  ]
+}
